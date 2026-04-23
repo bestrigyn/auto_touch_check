@@ -1,0 +1,55 @@
+/* Основной контейнер всплывающего меню — УВЕЛИЧЕН */
+#my-spell-gui {
+    position: absolute !important;
+    background: #000000 !important; /* Черный фон */
+    border: 2px solid #00ffcc !important; /* Бирюзовая рамка */
+    box-shadow: 0 0 25px rgba(0, 255, 204, 0.6) !important; /* Свечение */
+    z-index: 2147483647 !important;
+    padding: 12px !important; /* Еще немного увеличил отступы */
+    border-radius: 14px !important;
+    display: none;
+    flex-direction: row !important;
+    gap: 12px !important; /* Расстояние между кнопками */
+    align-items: center;
+}
+
+/* Кнопки с вариантами слов — КРУПНЫЙ ТЕКСТ */
+.spell-btn {
+    background: #1a1a1a !important;
+    color: #00ffcc !important;
+    border: 1px solid #333 !important;
+    padding: 10px 20px !important; /* Кнопки стали больше, чтобы легче попадать */
+    cursor: pointer !important;
+    border-radius: 8px !important;
+    font-size: 18px !important; /* Увеличил шрифт до 18px для четкости */
+    font-family: sans-serif !important;
+    font-weight: bold !important;
+    white-space: nowrap !important;
+    transition: transform 0.1s ease, background 0.2s ease;
+}
+
+/* Эффект при наведении на кнопку */
+.spell-btn:hover {
+    background: #00ffcc !important;
+    color: #000000 !important;
+    transform: scale(1.08); /* Чуть заметнее увеличивается при наведении */
+}
+
+/* ВОЛНИСТОЕ ПОДЧЕРКИВАНИЕ (то, что советовал Яндекс) */
+/* Появляется на слове, когда ты на него нажал и открылось меню */
+::selection {
+    text-decoration: underline !important;
+    text-decoration-style: wavy !important; /* Та самая волна */
+    text-decoration-color: #ff4444 !important; /* Красный цвет волны */
+    background-color: rgba(255, 68, 68, 0.2) !important; /* Легкий красный фон выделения */
+    color: white !important; /* Цвет самого текста при выделении */
+}
+
+/* Поддержка для разных браузеров */
+::-moz-selection {
+    text-decoration: underline !important;
+    text-decoration-style: wavy !important;
+    text-decoration-color: #ff4444 !important;
+    background-color: rgba(255, 68, 68, 0.2) !important;
+    color: white !important;
+}

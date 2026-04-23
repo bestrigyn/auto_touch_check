@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Trophy Tracker Visual Pro",
+  "version": "3.0",
+  "description": "ИИ-корректор: запятые, регистр и орфография",
+  "permissions": ["activeTab"],
+  "host_permissions": [
+    "https://speller.yandex.net/*",
+    "https://api.languagetool.org/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ],
+  "icons": {
+    "16": "icons/icon_16x16.png",
+    "48": "icons/icon_48x48.png",
+    "128": "icons/icon_128x128.png"
+  },
+  "action": {  // Заменили browser_action на action
+    "default_title": "Trophy Tracker"
+  }
+}
